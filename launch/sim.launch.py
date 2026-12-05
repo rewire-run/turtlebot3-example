@@ -14,11 +14,7 @@ def generate_launch_description():
     )
 
     urdf = subprocess.run(
-        [
-            "xacro",
-            str(urdf_path),
-            "namespace:=/",
-        ],
+        ["xacro", str(urdf_path)],
         capture_output=True,
         text=True,
         check=True,
